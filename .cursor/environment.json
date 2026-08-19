@@ -1,0 +1,21 @@
+{
+  "name": "blocbeats",
+  "user": "ubuntu",
+  "repositoryDependencies": [
+    "github.com/torus-development/blocbeats-design-studio"
+  ],
+  "install": "cd /agent/repos/blocbeats-design-studio && npm ci",
+  "terminals": [
+    {
+      "name": "design-studio dev",
+      "command": "cd /agent/repos/blocbeats-design-studio && npm run dev",
+      "description": "Next.js dev server for the blocbeats-design-studio app (http://localhost:3000)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "design-studio",
+      "port": 3000
+    }
+  ]
+}
